@@ -7,7 +7,7 @@
 * 1998-06-25 v1.4
 
 # Main file hierarchy
-* /<*>.str
+* /${*}.str
 Cinematics [FMVs]
 * /dra.bin
 ???
@@ -16,33 +16,32 @@ Cinematics [FMVs]
 * /sd_j010.vb
 * /sd_j010.vh
 ??? audio
-* /bin/<*>.bin
+* /bin/${*}.bin
 ??? assets
-* /bin/f_<*>.bin
+* /bin/f_${*}.bin
 ??? graphical resources [???]
-* /boss/<boss>/<boss>.bin
+* /boss/${boss}/${boss}.bin
 Boss Map data
-* /boss/<boss>/f_<boss>.bin
+* /boss/${boss}/f_${boss}.bin
 Boss Map tiles
-* /boss/<boss>/sd_zk<boss>.vb
-* /boss/<boss>/sd_zk<boss>.vh
+* /boss/${boss}/sd_zk${boss}.vb
+* /boss/${boss}/sd_zk${boss}.vh
 Boss Map audio
 * /sd/cd1.da
 Points to Audio Track 1 [???]
 * /sd/xa_str1.da
 Soundtrack [Obscured XA]
-* /servant/<p>_<name>.bin
+* /servant/${p}_${name}.bin
 Family related assets
-* /st/<zone>/<zone>.bin
+* /st/${zone}/${zone}.bin
 Zone Map data
-* /st/<zone>/f_<zone>.bin
+* /st/${zone}/f_${zone}.bin
 Zone Map tiles
-* /st/<zone>/sd_zk<zone>.vb
-* /st/<zone>/sd_zk<zone>.vh
+* /st/${zone}/sd_zk${zone}.vb
+* /st/${zone}/sd_zk${zone}.vh
 Zone Map audio
-* /vab/sd_<player>.vb
-* /vab/sd_<player>.vh
+* /vab/sd_${player}.vb
+* /vab/sd_${player}.vh
 Character's related audio
 * /xa/draculax.css
 Don't know even why this was even included
-
