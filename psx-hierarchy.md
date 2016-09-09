@@ -2,7 +2,7 @@
 * /${*}.str
 	* Cinematic
 * /dra.bin
-	* ??? (probably random resources like menu)
+	* Main executable
 * /f_map.bin
 	* ??? (probably mini-map related graphics assets)
 * /sd_j010.vb
