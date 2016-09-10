@@ -21,6 +21,12 @@ total-size: 4 Bytes
 type: {u16_le x, u16_le y}
 ```
 
+### 2d_bigsize
+```
+total-size: 16 Bytes
+type: {u16_le width, u16_le height}
+```
+
 ### 2d_pos
 ```
 total-size: 2 Bytes
@@ -89,12 +95,47 @@ total-size: 1 Byte
 type: enum
 ```
 
+### entity_code_sprite
+```
+total-size: (>= 6 Bytes)
+type {
+	entity_sprite_partref ref,
+	union {
+		entity_sprite_part[VARIABLE] parts,
+		2d_big_pos dest_pos
+	}
+}
+```
+if `ref.is_mapped` then **parts** exists else **dest_pos** exists
+
+### entity_sprite_partref
+```
+total-size: 2 Byte
+endianness: le
+type {
+	u1 is_mapped,
+	union {
+		u15 count
+		u15 index
+	}
+}
+```
+if **is_mapped** then **count** will have the number of `entity_code_sprite.parts` else you'll have to find a generic part through the **index** value
+
+### entity_code_state
+```
+total-size: 2 Byte
+endianness: le
+```
+
 ### entity_def
 ```
-total-size: @@@TODO
+total-size: 10 bytes
 type: {
 	2d_bigpos pos,
-	@@@TODO
+	entity_identity identity,
+	entity_state state,
+	entity_ai_state ai_state
 }
 ```
 
@@ -136,10 +177,46 @@ type: {
 * **end** is always `0xFFFFFFFF`
 * TODO: is **start** little-endian?
 
+### entity_identity
+```
+total-size: 2 Byte
+endianness: le
+type: {
+	u3 unknow_a,
+	u3 unknow_b,
+	u10 type_id
+}
+```
+
 ### entity_layout_index
 ```
 total-size: 1 Byte
 type: u8
+```
+
+### entity_sprite_part
+```
+total-size: 22 Bytes
+type: {
+	u16_le draw_flags,
+	2d_bigpos dest_pos,
+	2d_bigsize dest_dim,
+	u16_le clut,
+	u16_le texture_pg,
+	2d_bigpos src_b_pos,
+	2d_bigpos src_e_pos,
+}
+```
+
+### entity_state
+```
+total-size: 2 Byte
+endianness: le
+type: {
+	u3 death_id,
+	u9 unknow,
+	u4 type_id
+}
 ```
 
 ### map
