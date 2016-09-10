@@ -1,6 +1,8 @@
 # PSX SotN Know Types and Code
 This page objective is to help developers in better understanding SotN resources and in no-way is a documentation to any code on this or any other project.
 
+**Note:** This is based on Nyxojaele's papers and hasn't yet be tested.
+
 ***
 ## Support Types, Structures and Arrays
 Before entering these lands you might understand a few items:
