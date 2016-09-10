@@ -47,20 +47,20 @@ type: {u8 width, u8 height}
 
 ### 2d_smallpos
 ```
-total-size: 1 Bytes
+total-size: 1 Byte
 type: {u4 x, u4 y}
 ```
 
 ### 2d_smallpos_16
 ```
-total-size: 1 Bytes
+total-size: 1 Byte
 type: 2d_smallpos
 ```
 Not real position, multiply each element by 16 to get real position
 
 ### 2d_smallpos_256
 ```
-total-size: 1 Bytes
+total-size: 1 Byte
 type: 2d_smallpos
 ```
 Not real position, multiply each element by 256 to get real position
