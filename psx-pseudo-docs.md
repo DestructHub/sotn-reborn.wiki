@@ -54,16 +54,16 @@ type: {u4 x, u4 y}
 ### 2d_smallpos_16
 ```
 total-size: 1 Bytes
-type: {u4 x, u4 y}
+type: 2d_smallpos
 ```
-Multiply each position by 16 to get real position
+Not real position, multiply each element by 16 to get real position
 
 ### 2d_smallpos_256
 ```
 total-size: 1 Bytes
-type: {u4 x, u4 y}
+type: 2d_smallpos
 ```
-Multiply each position by 256 to get real position
+Not real position, multiply each element by 256 to get real position
 
 ### clut
 ```
