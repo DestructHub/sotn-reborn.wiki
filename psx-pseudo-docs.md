@@ -122,7 +122,7 @@ type {
 ```
 if **is_mapped** then **count** will have the number of `entity_code_sprite.parts` else you'll have to find a generic part through the **index** value
 
-### entity_state
+### entity_code_state
 ```
 total-size: 2 Byte
 endianness: le
