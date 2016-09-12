@@ -23,7 +23,7 @@ type: {u16_le x, u16_le y}
 
 ### 2d_bigsize
 ```
-total-size: 16 Bytes
+total-size: 4 Bytes
 type: {u16_le width, u16_le height}
 ```
 
